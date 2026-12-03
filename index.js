@@ -26,6 +26,7 @@
   }
 
   function shapeStr(shape) {
+    if (shape === null) return 'empty (null)';
     if (!shape || !shape.length) return 'scalar';
     return '(' + shape.join(' × ') + ')';
   }
