@@ -1,0 +1,120 @@
+/* hdf5-viewer v2 — server-side h5py extraction */
+
+.h5-plugin {
+  display: flex;
+  gap: 0;
+  height: 600px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+  font-size: 13px;
+}
+
+/* Tree panel */
+.h5-tree {
+  width: 320px;
+  min-width: 240px;
+  overflow: auto;
+  border-right: 1px solid #e5e7eb;
+  background: #fafafa;
+  padding: 8px 0;
+}
+
+.h5-node {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.h5-node:hover { background: #eef2ff; }
+.h5-node.selected { background: #dbeafe; }
+
+.h5-icon { width: 12px; color: #6b7280; font-size: 10px; flex-shrink: 0; }
+.h5-name { font-weight: 500; color: #1f2937; }
+.h5-meta { color: #9ca3af; font-size: 11px; margin-left: 6px; }
+
+/* Detail panel */
+.h5-detail {
+  flex: 1;
+  overflow: auto;
+  padding: 16px 20px;
+}
+
+.h5-detail-head {
+  font-family: monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f4c5c;
+  word-break: break-all;
+  margin-bottom: 10px;
+}
+
+.h5-info { color: #4b5563; margin-bottom: 12px; }
+
+.h5-section {
+  font-weight: 600;
+  color: #374151;
+  margin: 14px 0 6px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 4px;
+}
+
+.h5-attrs { width: 100%; border-collapse: collapse; font-size: 12px; }
+.h5-attrs td { padding: 3px 8px; border-bottom: 1px solid #f3f4f6; vertical-align: top; }
+.h5-attr-k { color: #6b7280; font-weight: 600; white-space: nowrap; }
+
+.h5-values {
+  background: #f8f9fa;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 12px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 360px;
+  overflow: auto;
+}
+
+.h5-table-wrap { max-height: 400px; overflow: auto; border: 1px solid #e5e7eb; border-radius: 6px; }
+.h5-table { border-collapse: collapse; font-size: 12px; }
+.h5-table td {
+  padding: 3px 8px;
+  border: 1px solid #f0f0f0;
+  text-align: right;
+  font-family: monospace;
+  white-space: nowrap;
+}
+
+.h5-toolarge {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 6px;
+  padding: 14px;
+  color: #92400e;
+  line-height: 1.6;
+}
+
+.h5-preview-note {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 6px;
+  padding: 8px 12px;
+  color: #1e40af;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.h5-empty { color: #9ca3af; padding: 40px; text-align: center; }
+
+.ap-loading { padding: 40px; text-align: center; color: #6b7280; }
+
+.hdf5-error {
+  padding: 20px;
+  color: #b91c1c;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  text-align: center;
+}
